@@ -24,7 +24,7 @@ from collections import Counter
 import re
 from django.shortcuts import get_object_or_404
 from django.db.models.functions import Coalesce
-from authentication.models import Customer
+from wcc_auth_service.jwt_auth.authentication import CustomJWTAuthentication
 from utils.notification_thread import send_notification_async
 from utils.notification_utils.notification_types import NotificationType
 from utils.storages import (
